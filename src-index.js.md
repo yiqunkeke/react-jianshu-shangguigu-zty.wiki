@@ -1,4 +1,4 @@
-`
+```js
 import React from 'react';  // 如果在文件中使用了JSX语法，就一定要引入React
 import ReactDOM from 'react-dom';
 import App from './App'; // 组件
@@ -17,4 +17,4 @@ ReactDOM.render(
   document.getElementById('root') // 这里，把<App/>组件挂载到了id为root的节点上。
 );
 
-`
+```
