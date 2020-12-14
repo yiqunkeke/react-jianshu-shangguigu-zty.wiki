@@ -18,3 +18,7 @@ ReactDOM.render(
 );
 
 ```
+
+总结： **React的作用是解析JSX语法**
+
+**ReactDOM.render()的作用是将一个组件挂载到一个DOM节点上并渲染**。
